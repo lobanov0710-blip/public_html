@@ -1647,20 +1647,33 @@ section.hero h1 {
     border-radius: 18px;
 
     color: inherit;
-
-    background:
-        linear-gradient(
-            180deg,
-            rgba(20, 25, 33, 0.95),
-            rgba(10, 14, 20, 0.92)
-        );
-
     text-decoration: none;
 
     transition:
         transform 0.28s ease,
         border-color 0.28s ease,
         box-shadow 0.28s ease;
+}
+
+.route-card,
+.route-page.route-page--moscow :is(
+    .route-hero__route-card,
+    .route-intro__content > p,
+    .route-feature-card,
+    .route-airport-card,
+    .route-airport__card,
+    .route-process__item,
+    .route-price__action,
+    .route-return__points,
+    .faq-item,
+    .route-order .contact-form
+) {
+    background:
+        linear-gradient(
+            180deg,
+            rgba(20, 25, 33, 0.95),
+            rgba(10, 14, 20, 0.92)
+        );
 }
 
 .route-card::before {
@@ -5702,10 +5715,6 @@ header:not(.site-header) h1 {
 
     .route-page--moscow {
         background-attachment: fixed;
-    }
-
-    .route-page--moscow .route-hero__route-card {
-        background: rgba(255, 255, 255, 0.04);
     }
 
     .route-page--moscow .route-hero,
