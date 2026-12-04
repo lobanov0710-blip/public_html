@@ -5693,11 +5693,7 @@ header:not(.site-header) h1 {
     }
 
     .route-page--moscow {
-        background-image:
-            linear-gradient(to bottom, transparent 45%, #070a0f),
-            url("images/backgraund.webp");
-        background-size: 100% 100vh, auto 100vh;
-        background-size: 100% 100svh, auto 100svh;
+        background-attachment: fixed;
     }
 
     .route-page--moscow .route-hero {
