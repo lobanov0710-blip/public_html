@@ -573,7 +573,7 @@ section.show {
 ========================================================= */
 
 .home-page > section:not(.hero),
-.route-page.route-page--moscow > :is(section, .route-hero) {
+body.route-page > :is(section, .route-hero) {
     width: calc(100% - 40px);
     max-width: var(--container);
 
@@ -1656,12 +1656,29 @@ section.hero h1 {
 }
 
 .route-card,
-.route-page.route-page--moscow :is(
+body.home-page > section :is(
+    .tariff-card,
+    .trust-item,
+    .moscow-transfer__info,
+    .car-card,
+    .process-card,
+    .service-card,
+    .review-card,
+    .faq-item,
+    .contact-form
+),
+body.route-page :is(
     .route-hero__route-card,
     .route-intro__content > p,
     .route-feature-card,
     .route-airport-card,
     .route-airport__card,
+    .route-destination-card,
+    .route-destination__card,
+    .route-long-distance__card,
+    .route-direct__card,
+    .route-area__card,
+    .route-stops__points > div,
     .route-process__item,
     .route-price__action,
     .route-return__points,
@@ -3767,7 +3784,7 @@ header:not(.site-header) h1 {
    25. ROUTE PAGES — HERO
 ========================================================= */
 
-.route-page.route-page--moscow > :is(section, .route-hero) {
+body.route-page > :is(section, .route-hero) {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
     box-shadow: none;
@@ -4980,7 +4997,7 @@ header:not(.site-header) h1 {
     }
 
     .home-page > section:not(.hero),
-    .route-page.route-page--moscow > :is(section, .route-hero) {
+    body.route-page > :is(section, .route-hero) {
         width:
             calc(100% - 24px);
 
