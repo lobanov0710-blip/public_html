@@ -5692,6 +5692,23 @@ header:not(.site-header) h1 {
         background-attachment: scroll;
     }
 
+    .route-page--moscow {
+        background-size: auto 100vh;
+        background-size: auto 100svh;
+    }
+
+    .route-page--moscow .route-hero,
+    .route-page--moscow .route-hero__route-card {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+
+    .route-page--moscow #tgForm .form-field > input,
+    .route-page--moscow #tgForm .form-field > textarea {
+        min-height: 48px;
+        font-size: 16px;
+    }
+
     .route-page > header {
         flex-direction: column;
         align-items: flex-start;
