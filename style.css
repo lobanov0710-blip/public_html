@@ -5693,8 +5693,20 @@ header:not(.site-header) h1 {
     }
 
     .route-page--moscow {
-        background-size: auto 100vh;
-        background-size: auto 100svh;
+        background-attachment: fixed;
+    }
+
+    .route-page--moscow .route-hero {
+        background:
+            linear-gradient(
+                135deg,
+                rgba(14, 20, 29, 0.58),
+                rgba(7, 11, 17, 0.48)
+            );
+    }
+
+    .route-page--moscow .route-hero__route-card {
+        background: rgba(255, 255, 255, 0.04);
     }
 
     .route-page--moscow .route-hero,
