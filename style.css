@@ -5011,6 +5011,15 @@ body.route-page > :is(section, .route-hero) {
         padding: 0;
     }
 
+    .home-page .trust-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .home-page .trust-item > div {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
     .home-page .section-heading {
         margin-bottom: 24px;
     }
