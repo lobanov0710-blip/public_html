@@ -5933,7 +5933,9 @@ body.route-page > :is(section, .route-hero) {
 @media (max-width: 420px) {
 
     .site-brand__subtitle {
-        display: none;
+        font-size: 10px;
+        line-height: 1.25;
+        white-space: normal;
     }
 
     .header-inner {
