@@ -572,7 +572,8 @@ section.show {
    07. HOMEPAGE — SECTION SYSTEM
 ========================================================= */
 
-.home-page > section:not(.hero) {
+.home-page > section:not(.hero),
+.route-page.route-page--moscow > :is(section, .route-hero) {
     width: calc(100% - 40px);
     max-width: var(--container);
 
@@ -3753,6 +3754,12 @@ header:not(.site-header) h1 {
    25. ROUTE PAGES — HERO
 ========================================================= */
 
+.route-page.route-page--moscow > :is(section, .route-hero) {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: none;
+}
+
 .route-page .route-hero {
     position: relative;
 
@@ -4959,7 +4966,8 @@ header:not(.site-header) h1 {
         background-attachment: scroll;
     }
 
-    .home-page > section:not(.hero) {
+    .home-page > section:not(.hero),
+    .route-page.route-page--moscow > :is(section, .route-hero) {
         width:
             calc(100% - 24px);
 
@@ -5694,15 +5702,6 @@ header:not(.site-header) h1 {
 
     .route-page--moscow {
         background-attachment: fixed;
-    }
-
-    .route-page--moscow .route-hero {
-        background:
-            linear-gradient(
-                135deg,
-                rgba(14, 20, 29, 0.58),
-                rgba(7, 11, 17, 0.48)
-            );
     }
 
     .route-page--moscow .route-hero__route-card {
