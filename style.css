@@ -5727,21 +5727,16 @@ body.route-page > :is(section, .route-hero) {
     }
 
     .route-page {
-        background-attachment: scroll;
-    }
-
-    .route-page--moscow {
         background-attachment: fixed;
     }
 
-    .route-page--moscow .route-hero,
-    .route-page--moscow .route-hero__route-card {
+    .route-page .route-hero__route-card {
         -webkit-backdrop-filter: none;
         backdrop-filter: none;
     }
 
-    .route-page--moscow #tgForm .form-field > input,
-    .route-page--moscow #tgForm .form-field > textarea {
+    .route-page #tgForm .form-field > input,
+    .route-page #tgForm .form-field > textarea {
         min-height: 48px;
         font-size: 16px;
     }
