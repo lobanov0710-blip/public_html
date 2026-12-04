@@ -15,6 +15,7 @@
     --surface: rgba(12, 17, 24, 0.94);
     --surface-strong: rgba(8, 12, 18, 0.97);
     --surface-soft: rgba(255, 255, 255, 0.04);
+    --section-background: rgba(255, 255, 255, 0.035);
 
     --border: rgba(255, 255, 255, 0.08);
     --border-strong: rgba(255, 255, 255, 0.14);
@@ -587,7 +588,7 @@ body.route-page > :is(section, .route-hero) {
     border-radius: 16px;
 
     background:
-        rgba(255, 255, 255, 0.035);
+        var(--section-background);
 }
 
 .home-page > section > h2 {
@@ -5007,8 +5008,34 @@ body.route-page > :is(section, .route-hero) {
         border-radius: 14px;
     }
 
+    .home-page {
+        background-attachment: fixed;
+    }
+
     .home-page > .trust-section {
-        padding: 0;
+        padding: 24px 16px !important;
+        border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    }
+
+    .home-page > .trust-section,
+    .home-page > .moscow-transfer {
+        background: var(--section-background) !important;
+    }
+
+    .home-page .trust-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+        border: 0;
+        background: transparent;
+    }
+
+    .home-page .trust-item {
+        border-radius: 14px;
+    }
+
+    .home-page .trust-item > div {
+        min-width: 0;
+        overflow-wrap: anywhere;
     }
 
     .home-page .section-heading {
@@ -5151,6 +5178,10 @@ body.route-page > :is(section, .route-hero) {
             26px;
 
         border-radius: 19px;
+        background: var(--section-background);
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+        box-shadow: none;
     }
 
     .home-page #calc > h2 {
