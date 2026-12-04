@@ -721,14 +721,15 @@ body.route-page > :is(section, .route-hero) {
 }
 
 .site-brand__subtitle {
+    max-width: 30ch;
     margin-top: 4px;
 
     color:
-        rgba(255, 255, 255, 0.62);
+        rgba(255, 255, 255, 0.78);
 
     font-size: 11px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
 }
 
 .header-nav {
@@ -5067,6 +5068,7 @@ body.route-page > :is(section, .route-hero) {
 
     .site-brand {
         min-width: 0;
+        flex-shrink: 1;
     }
 
     .site-brand__name {
@@ -5075,8 +5077,7 @@ body.route-page > :is(section, .route-hero) {
     }
 
     .site-brand__subtitle {
-        font-size: 9px;
-        white-space: nowrap;
+        font-size: 10px;
     }
 
     .header-phone {
@@ -5931,12 +5932,6 @@ body.route-page > :is(section, .route-hero) {
 ========================================================= */
 
 @media (max-width: 420px) {
-
-    .site-brand__subtitle {
-        font-size: 10px;
-        line-height: 1.25;
-        white-space: normal;
-    }
 
     .header-inner {
         padding-left: 10px;
